@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://cfphisn0wb36p"]
 
+[ext_resource type="Script" uid="uid://cfly3nktc5uh4" path="res://scenes/cafeman_main.gd" id="1_dnwtk"]
 [ext_resource type="Texture2D" uid="uid://cwxm5yicvvk16" path="res://cafemen.png" id="1_sa7fr"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g2els"]
@@ -112,11 +113,11 @@ animations = [{
 }]
 
 [node name="CafeMan" type="CharacterBody2D" unique_id=1802647665]
+script = ExtResource("1_dnwtk")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1720386672]
 shape = SubResource("RectangleShape2D_g2els")
 
 [node name="Sprite" type="AnimatedSprite2D" parent="." unique_id=2014995385]
 sprite_frames = SubResource("SpriteFrames_3vyb7")
-animation = &"walk_left"
-frame_progress = 0.80927753
+animation = &"walk_up"

@@ -5,3 +5,6 @@
 [node name="Cafe" type="Node2D" unique_id=2062838676]
 
 [node name="CafeMan" parent="." unique_id=1802647665 instance=ExtResource("1_nhayl")]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=715877037]
+zoom = Vector2(6, 6)
