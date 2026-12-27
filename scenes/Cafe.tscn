@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://b6502lsoan4ak"]
+
+[ext_resource type="PackedScene" uid="uid://cfphisn0wb36p" path="res://scenes/cafeman.tscn" id="1_nhayl"]
+
+[node name="Cafe" type="Node2D" unique_id=2062838676]
+
+[node name="CafeMan" parent="." unique_id=1802647665 instance=ExtResource("1_nhayl")]
