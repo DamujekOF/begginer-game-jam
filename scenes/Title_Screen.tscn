@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://bpsyhbr56y6fd"]
+
+[ext_resource type="Texture2D" uid="uid://bve4kjfasqfd0" path="res://art/gui_art/image.png" id="1_4qofq"]
+[ext_resource type="Script" uid="uid://dxpo3gftie1a4" path="res://scripts/button_funcionality.gd" id="1_i1cyk"]
+
+[node name="TitleScreen" type="Control" unique_id=238894392]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_i1cyk")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=493048936]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 8
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 8
+theme_override_constants/margin_bottom = 8
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer" unique_id=2040599144]
+layout_mode = 2
+texture = ExtResource("1_4qofq")
+expand_mode = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=918475801]
+layout_mode = 2
+size_flags_horizontal = 16
+size_flags_vertical = 17
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="Button" type="Button" parent="MarginContainer/VBoxContainer" unique_id=97489894]
+layout_mode = 2
+theme_override_font_sizes/font_size = 80
+text = "PLAY"
+
+[node name="Button2" type="Button" parent="MarginContainer/VBoxContainer" unique_id=420078523]
+layout_mode = 2
+theme_override_font_sizes/font_size = 80
+text = "EXIT"
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Button" to="." method="_on_play_button_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Button2" to="." method="_on_exit_button_pressed"]

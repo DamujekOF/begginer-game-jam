@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://00nveo6x16a5"
-path="res://.godot/imported/tileset.png-a39e944f25b35d62f55d4f98a36e2b5e.ctex"
+uid="uid://coekjd4vx2khg"
+path="res://.godot/imported/frontchair.png-dbd500e27abd75be964642ea6f872843.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://tileset.png"
-dest_files=["res://.godot/imported/tileset.png-a39e944f25b35d62f55d4f98a36e2b5e.ctex"]
+source_file="res://art/frontchair.png"
+dest_files=["res://.godot/imported/frontchair.png-dbd500e27abd75be964642ea6f872843.ctex"]
 
 [params]
 

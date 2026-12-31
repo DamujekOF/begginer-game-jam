@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cfphisn0wb36p"]
 
-[ext_resource type="Script" uid="uid://cfly3nktc5uh4" path="res://scenes/cafeman_main.gd" id="1_dnwtk"]
-[ext_resource type="Texture2D" uid="uid://cwxm5yicvvk16" path="res://cafemen.png" id="1_sa7fr"]
+[ext_resource type="Script" uid="uid://cfly3nktc5uh4" path="res://scripts/cafeman_main.gd" id="1_dnwtk"]
+[ext_resource type="Texture2D" uid="uid://cwxm5yicvvk16" path="res://art/cafemen.png" id="1_sa7fr"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_g2els"]
 

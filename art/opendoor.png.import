@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cep2wth8jpr7f"
-path="res://.godot/imported/closedoor.png-7ff386c19f01ff2a6ea8ca21331be115.ctex"
+uid="uid://dm0bnwhvha86"
+path="res://.godot/imported/opendoor.png-f1e6fd7e6d19b55bcdd2e51e02bdc79c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://closedoor.png"
-dest_files=["res://.godot/imported/closedoor.png-7ff386c19f01ff2a6ea8ca21331be115.ctex"]
+source_file="res://art/opendoor.png"
+dest_files=["res://.godot/imported/opendoor.png-f1e6fd7e6d19b55bcdd2e51e02bdc79c.ctex"]
 
 [params]
 

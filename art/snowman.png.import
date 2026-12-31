@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dm0bnwhvha86"
-path="res://.godot/imported/opendoor.png-3d3dbebbb8f3e995e9f4fcf70c295a50.ctex"
+uid="uid://co1uayxa8ij8a"
+path="res://.godot/imported/snowman.png-40eb88752eee9aec8c54a9520d614a91.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://opendoor.png"
-dest_files=["res://.godot/imported/opendoor.png-3d3dbebbb8f3e995e9f4fcf70c295a50.ctex"]
+source_file="res://art/snowman.png"
+dest_files=["res://.godot/imported/snowman.png-40eb88752eee9aec8c54a9520d614a91.ctex"]
 
 [params]
 

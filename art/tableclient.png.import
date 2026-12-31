@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://csio3dytsb7sx"
-path="res://.godot/imported/leftchair.png-d20d997e1a3e6bf7e50bdd9b36b8b5a8.ctex"
+uid="uid://8qfqf38enm4m"
+path="res://.godot/imported/tableclient.png-47ff21b5d1d6d926dd4fb94ec7010882.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://leftchair.png"
-dest_files=["res://.godot/imported/leftchair.png-d20d997e1a3e6bf7e50bdd9b36b8b5a8.ctex"]
+source_file="res://art/tableclient.png"
+dest_files=["res://.godot/imported/tableclient.png-47ff21b5d1d6d926dd4fb94ec7010882.ctex"]
 
 [params]
 

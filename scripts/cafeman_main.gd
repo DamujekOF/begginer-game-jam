@@ -1,6 +1,6 @@
 class_name Player extends CharacterBody2D
 
-const SPEED: float = 120.0
+@export var SPEED: float = 120.0
 @onready var sprite: AnimatedSprite2D = $Sprite
 
 func _physics_process(_delta: float) -> void:

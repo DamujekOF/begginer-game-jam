@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://vyvp6d8apbjj"
-path="res://.godot/imported/backsidechair.png-91bdf1db3c6009b0bb0a14a5c999889d.ctex"
+path="res://.godot/imported/backsidechair.png-55f01fa4b2710ebd88db078dd7ea3111.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://backsidechair.png"
-dest_files=["res://.godot/imported/backsidechair.png-91bdf1db3c6009b0bb0a14a5c999889d.ctex"]
+source_file="res://art/backsidechair.png"
+dest_files=["res://.godot/imported/backsidechair.png-55f01fa4b2710ebd88db078dd7ea3111.ctex"]
 
 [params]
 

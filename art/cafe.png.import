@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cothesi3015ga"
-path="res://.godot/imported/smdoor.png-a92ac5477f3f935e695cfc4772594e0e.ctex"
+uid="uid://85p80xavea5t"
+path="res://.godot/imported/cafe.png-46003d662bde8956a2fd551369c5f0c1.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://smdoor.png"
-dest_files=["res://.godot/imported/smdoor.png-a92ac5477f3f935e695cfc4772594e0e.ctex"]
+source_file="res://art/cafe.png"
+dest_files=["res://.godot/imported/cafe.png-46003d662bde8956a2fd551369c5f0c1.ctex"]
 
 [params]
 

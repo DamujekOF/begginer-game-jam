@@ -1,8 +1,8 @@
 [gd_scene format=4 uid="uid://b6502lsoan4ak"]
 
 [ext_resource type="PackedScene" uid="uid://cfphisn0wb36p" path="res://scenes/cafeman.tscn" id="1_nhayl"]
-[ext_resource type="Texture2D" uid="uid://00nveo6x16a5" path="res://tileset.png" id="2_wn252"]
-[ext_resource type="Texture2D" uid="uid://85p80xavea5t" path="res://cafe.png" id="3_wwrxh"]
+[ext_resource type="Texture2D" uid="uid://00nveo6x16a5" path="res://art/tileset.png" id="2_wn252"]
+[ext_resource type="Texture2D" uid="uid://85p80xavea5t" path="res://art/cafe.png" id="3_wwrxh"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5ge08"]
 texture = ExtResource("2_wn252")
@@ -21,7 +21,8 @@ sources/0 = SubResource("TileSetAtlasSource_5ge08")
 [node name="CafeMan" parent="." unique_id=1802647665 instance=ExtResource("1_nhayl")]
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=715877037]
-zoom = Vector2(6, 6)
+position = Vector2(8, 0)
+zoom = Vector2(5, 5)
 
 [node name="tileset" type="TileMapLayer" parent="." unique_id=27126260]
 z_index = -3

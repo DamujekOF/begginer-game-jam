@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://coekjd4vx2khg"
-path="res://.godot/imported/frontchair.png-f6033abc810242f12b8d3978f8b2ef18.ctex"
+uid="uid://bve4kjfasqfd0"
+path="res://.godot/imported/image.png-6e3933bdf5edb8b5b5a3be9a7748c9e5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://frontchair.png"
-dest_files=["res://.godot/imported/frontchair.png-f6033abc810242f12b8d3978f8b2ef18.ctex"]
+source_file="res://art/gui_art/image.png"
+dest_files=["res://.godot/imported/image.png-6e3933bdf5edb8b5b5a3be9a7748c9e5.ctex"]
 
 [params]
 

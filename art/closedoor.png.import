@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c41ixocb7f4e7"
-path="res://.godot/imported/rightchair.png-d5b6ce69eb947209677b181982aa1115.ctex"
+uid="uid://cep2wth8jpr7f"
+path="res://.godot/imported/closedoor.png-d42b27253aa7cc4187157062dec2a963.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://rightchair.png"
-dest_files=["res://.godot/imported/rightchair.png-d5b6ce69eb947209677b181982aa1115.ctex"]
+source_file="res://art/closedoor.png"
+dest_files=["res://.godot/imported/closedoor.png-d42b27253aa7cc4187157062dec2a963.ctex"]
 
 [params]
 
